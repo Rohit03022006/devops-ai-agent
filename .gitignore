@@ -1,0 +1,16 @@
+# Ignore node_modules folder
+node_modules/
+
+# Ignore all .log files
+*.log
+
+# Ignore a specific file
+secrets.txt
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Do not ignore a specific file (negation)
+!important.log
+.env
