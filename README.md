@@ -45,7 +45,7 @@ An intelligent, terminal-based DevOps workspace powered by **Ollama** and **Qwen
 
 ---
 
-## 📦 Installation
+## Installation
 
 1.  **Clone the repository**:
     ```bash
@@ -67,7 +67,7 @@ An intelligent, terminal-based DevOps workspace powered by **Ollama** and **Qwen
 
 ---
 
-## 🏃 Usage
+##  Usage
 
 Start the agent:
 ```bash
@@ -87,7 +87,7 @@ node index.js
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 - `src/core/`: Agent logic, Ollama integration, and session management.
 - `src/ui/`: Themes, banners, and CLI formatting utilities.
@@ -97,7 +97,7 @@ node index.js
 
 ---
 
-## 🔒 Security Policy
+##  Security Policy
 
 This tool executes shell commands on your local machine. 
 - **Always** review the command before confirming execution.
